@@ -1,0 +1,34 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.w3-theme-l1 {color:#000 !important; background-color:#cee1e3 !important}
+
+.slides{
+    width: 100%; background-color:#C1D9DB; padding:1em;
+}
+.content-slides{
+    max-width: 35em ;height:40%; width:80%; display:block; margin:auto;
+}
+.img-principal{
+    width: 100vw;
+    height:40vw;
+    background-image:url('./imgs/memiEdif.png');
+    background-size: cover;
+    font-size: 5vw;
+    font-weight: bold;
+    color: #F7F9F7;
+
+    display: flex;             
+    justify-content: center;    
+    align-items: center;        
+    text-align: center; 
+}
+.menu-icono{
+    font-size: clamp(3em, 8em, 2em) !important;
+    color: #F7F9F7;
+    cursor: pointer;
+}
+.menu-dropdown.open {
+  display: block;
+  max-height: 500px;   /* se expande suavemente */
+}

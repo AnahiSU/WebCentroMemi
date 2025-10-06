@@ -1,0 +1,178 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    margin-top: 4em;
+}
+.w3-theme-l1 {color:#000 !important; background-color:#cee1e3 !important}
+
+
+.slides{
+    width: 100%;
+    background-color:#d9e3e4; 
+    padding:1em;
+}
+.content-slides{
+    max-width: 35em ;
+    height:40%; 
+    width:80%; 
+    display:block; 
+    margin:auto;
+}
+.img-principal{
+    width: 100vw;
+    height:40vw;
+    background-image:url('./imgs/memiEdif.png');
+    background-size: cover;
+    font-size: 5vw;
+    font-weight: bold;
+    color: #F7F9F7;
+
+    display: flex;             
+    justify-content: center;    
+    align-items: center;        
+    text-align: center; 
+}
+.mapa-ubicacion{
+    background-color: #d9e3e4;
+}
+.menu-icono{
+    font-size: clamp(3em, 8em, 2em) !important;
+    color: #F7F9F7;
+    cursor: pointer;
+}
+.menu-dropdown{
+    color: #F7F9F7;
+    font-weight: bold;
+}
+.menu-dropdown.open {
+  display: block;
+  max-height: 500px;
+}
+#dropdown{
+    background-color: #6c9396;
+}
+.menu-dropdown .w3-bar-item{
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+.info-footer{
+    padding: 1.5em;
+    background-color: #639A9F;
+    color: #F7F9F7;
+    font-size: 1em;
+}
+.elem-footer{
+    display: flex;  
+    align-items: center; 
+    gap:0.5em;
+    margin:0.2em 0;
+}
+.elem-footer p{
+    margin :0.2em;
+}
+
+h2,h4{
+    font-weight: bold;
+}
+.info-mision{
+    padding: 2em;
+    margin:0;
+    background-color: #d9e3e4;
+}
+.info-mision p{
+    margin: 0.5em;
+}
+.info-mision h4{
+    margin: 0.5em;
+    font-weight: bold;
+}
+
+.antecedentes{
+    padding: 2em;
+    margin: 0em;
+    padding-bottom:1em ;
+    background-color: #d9e3e4;
+}
+.antecedentes p{
+    margin: 0.2em;
+}
+.autoridades{
+    padding: 2em;
+    background-color: #d9e3e4;
+}
+.carta{
+    background-color: #f0f4f5;
+}
+.servicios-info{
+    padding: 2em;
+    margin: 0em;
+    padding-bottom:1em ;
+    background-color: #d9e3e4;
+}
+
+.icpc-info{
+    padding: 2em;
+    margin: 0em;
+    padding-bottom:1em ;
+    background-color: #d9e3e4;
+}
+
+.img-valores {
+    width: 100%;        
+    max-width: 500px;   
+    display: block;      
+    margin: auto;
+    border-radius: 8px;  
+}
+header{
+    position: fixed; top: 0; width: 100%; z-index: 1000;background-color: #477175;
+}
+
+#mision-valores {
+  padding: 0;
+}
+
+.text-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.img-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-side img {
+  max-width: 75%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.mision-row, .valores-row {
+  align-items: center;
+}
+
+@media (min-width: 769px) {
+  .mision-row .text-side {
+    order: 1;
+  }
+  .mision-row .img-side {
+    order: 2;
+  }
+
+  .valores-row .img-side {
+    order: 1;
+  }
+  .valores-row .text-side {
+    order: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .img-side img {
+    max-width: 95%;
+    margin-top: 10px;
+  }
+}

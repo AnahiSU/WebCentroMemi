@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-metro.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-2025.css">
+
+    <title>Centro MEMI</title>
+</head>
+
+<body>
+    <header>
+        <div class="w3-padding-large" style="display:flex; justify-content:space-between; align-items:center;">
+            <div style="display:flex; justify-content:start;">
+                <img src="imgs/memiLogo.png" style="width: 30%;" alt="logo memi">
+            </div>
+
+            <div style="display:flex; justify-content:end; gap: 1em; align-items:center;">
+                <img src="imgs/fcytLogo.png" style="width: 30%;" alt="fcyt logo">
+                <i onclick="toggleDropdown()" class="menu-icono fa fa-bars"></i>
+            </div>
+        </div>
+        <div id="dropdown" class="menu-dropdown w3-bar-block w3-card" style="display:none;">
+            <a href="#mision-valores" class="w3-bar-item w3-button menu-op">Mision, vision y valores</a>
+            <a href="#acerca-de" class="w3-bar-item w3-button">Acerca de</a>
+            <a href="#servicios" class="w3-bar-item w3-button">Servicios</a>
+            <a href="#icpc" class="w3-bar-item w3-button">ICPC UMSS</a>
+            <a href="#contacto" class="w3-bar-item w3-button">Contacto</a>
+        </div>
+    </header>
+
+    <section class="" style="width: 100%;">
+        <div class="img-principal">
+            <p class="w3-container w3-center " style="text-shadow:2px 1px 0 #444">Centro de Mejoramiento de la Enseñanza de la Matemática y la
+                Informática</p>
+        </div>
+
+        <section>
+            <h2 class="w3-center" style="margin: 0.2em">Avisos/Cursos</h2>
+
+            <div class="slides w3-center w3-display-container">
+                <img class="content-slides mySlides"
+                    src="https://scontent.fcbb2-2.fna.fbcdn.net/v/t39.30808-6/485475197_1159616502617311_4139070339943216745_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CFzFPQaUfusQ7kNvwGQgW6X&_nc_oc=AdmXps53nS5p502xa12o3nQkIbNI2Gg2Cf4WAqJ9jZXp87jdlJT-tT3n-PQMMQ6gyFewZqBO1shsl4P5FTKedTtn&_nc_zt=23&_nc_ht=scontent.fcbb2-2.fna&_nc_gid=nI4B0dmdkzCbiue3aIP_4Q&oh=00_AfeApxp1Az0enJ9QKZnoy9iWfU3S94oKVeBZrymyEcOFMA&oe=68E7ADD0">
+                <img class="content-slides mySlides"
+                    src="https://scontent.fcbb2-2.fna.fbcdn.net/v/t39.30808-6/516623195_1242183937693900_8102777952400492993_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=n1iHH8gPEH4Q7kNvwEJF1yD&_nc_oc=AdkRsxr4o0CTXGPd9nPJTYwDGAgKTOXEZvIkeRDAPyILCrAoBcwuAibRkoxXKcCmQPA9RvMaSMPCI_bQ1za-_n0q&_nc_zt=23&_nc_ht=scontent.fcbb2-2.fna&_nc_gid=hfMnVyFZ0BuyEQtQQs-czA&oh=00_Afc8bChaBJqfM2zb9SjJeMGjFNfyfQMhJo5RsDGKnSjydw&oe=68E7A630">
+                <img class="content-slides mySlides"
+                    src="https://scontent.fcbb2-1.fna.fbcdn.net/v/t39.30808-6/485793008_1159833639262264_5560706964077377164_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_ohc=uTjXGqeK2YcQ7kNvwHpyyIT&_nc_oc=AdkZD_Ps0erBLk1sBJHC3BCIbDh7h7pMycrnM3kWpm4S0nSRfJTVPKON2Vv9ussTkJrHDjg4xaq6v1ObD0-zLJTQ&_nc_zt=23&_nc_ht=scontent.fcbb2-1.fna&_nc_gid=bYLeyteZjKztEjYW8LzW2Q&oh=00_AfdCZ_crRz8w2DuVTd1dWBiavfUhj0pc2GijEPtDYzg7Xw&oe=68E78602">
+
+                <button class="w3-button w3-display-left" onclick="plusDivs(-1)">&#10094;</button>
+                <button class="w3-button w3-display-right" onclick="plusDivs(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <section class="w3-center">
+            <h2 style="margin: 0.2em">Ubicación</h2>
+            <div class="mapa-ubicacion w3-padding">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d673.0552488404455!2d-66.14649339788784!3d-17.393775996528976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e37335d47b15c5%3A0x5c3d5c166e912e53!2sCENTRO%20DE%20PROGRAMA%20DE%20MEJORAMIENTO%20DE%20LA%20ENSE%C3%91ANZA%20DE%20LA%20MATEM%C3%81TICA%20E%20INFORM%C3%81TICA%20(MEMI)!5e0!3m2!1sen!2sbo!4v1759771171126!5m2!1sen!2sbo" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+        <section id="mision-valores" class="w3-container">
+        <h2 class="w3-center">Misión, Visión y Valores</h2>
+        
+        <div class="info-mision">
+            <!-- Misión -->
+            <div class="w3-row-padding w3-margin-top mision-row">
+            <div class="w3-col s12 m6 text-side">
+                <h4>Misión</h4>
+                <p>
+                Brindar cursos especializados, asesoramiento y elaboración de textos de apoyo a profesionales de
+                las áreas de Matemáticas e Informática tanto de Universidad como de Colegio, orientados al
+                mejoramiento de su enseñanza y aprendizaje.
+                </p>
+            </div>
+            <div class="w3-col s12 m6 img-side">
+                <img
+                src="https://scontent.fcbb2-2.fna.fbcdn.net/v/t39.30808-6/514343904_24316126601339453_6175648282108901207_n.jpg?stp=dst-jpg_r270_tt6&_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=6bKqYLMAZgoQ7kNvwGI8cxg&_nc_oc=AdlKbBavxZTcBg18Sp_Q943aOZgp9b7EHOhT67Gm2LW9yLIG0d_-kbAbNy8fjnDddZuu341JhuVwXnOI-3tB-geg&_nc_zt=23&_nc_ht=scontent.fcbb2-2.fna&_nc_gid=M6OKX0tBkKjoFKqjeXSr2g&oh=00_Afeu87qLosvxq2Ux-999pk_EpYyOkPhT05MikrlBgZg6Qw&oe=68E9D62E"
+                alt="Misión"
+                class="w3-image w3-round-large"
+                >
+            </div>
+            </div>
+
+            <!-- Valores + Visión -->
+            <div class="w3-row-padding w3-margin-top valores-row">
+            <div class="w3-col s12 m6 img-side">
+                <img
+                src="https://scontent.fcbb2-1.fna.fbcdn.net/v/t39.30808-6/515541264_24315309738087806_481552202690206949_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LMLJJh7qBAYQ7kNvwE6IyCP&_nc_oc=AdnqcDf41JRNEyQld6YSjzuqI5GhqOkILMv5w6p3hEjlKr2p82yN6_8yZUR_pVyVr5Dfnczvg9aUOXs9H_HyFVV2&_nc_zt=23&_nc_ht=scontent.fcbb2-1.fna&_nc_gid=4A3s2bxR_0R6N8j65DK4oQ&oh=00_Affj-UKD6G4gtvb54qqAscGxZry_uIhejGDmT6OvJ2c0Hw&oe=68E9B5D3"
+                alt="Valores"
+                class="w3-image w3-round-large"
+                >
+            </div>
+            <div class="w3-col s12 m6 text-side">
+                <h4>Valores</h4>
+                <p>
+                Nuestros valores son el corazón de nuestro trabajo: respeto, colaboración, compromiso, responsabilidad, confianza, trabajo en equipo, espíritu crítico, innovación y creatividad.
+                </p>
+                <h4>Visión</h4>
+                <p>
+                Ser un Centro de apoyo de referencia en la enseñanza de la Matemática y la Informática en nuestra comunidad.
+                </p>
+            </div>
+            </div>
+        </div>
+        </section>
+
+
+
+        <section id="acerca-de">
+            <h2 class="w3-center">Acerca de</h2>
+            <div class="antecedentes">
+                <h4>Antecedentes historicos</h4>
+                <p>En enero de 1991 inició sus actividades el Programa de Mejoramiento de la Enseñanza de la Matemática
+                    e
+                    Informática (MEMI), con el objetivo de mejorar la educación en las áreas de Matemática e Informática
+                    de
+                    la Facultad de Ciencias y Tecnología en la Universidad Mayor de San Simón. El Proyecto cubrió tres
+                    áreas: Matemáticas a nivel universitario, Matemáticas a nivel ciclo medio e Informática a nivel
+                    universitario. La segunda fase del Programa MEMI abarca el período 1994-1997, en la cual se destacan
+                    los
+                    primeros posgrados de San Simón, en áreas de Matemática e Informática. Finalmente, la tercera fase
+                    abarca el período 1999-2003. Su tarea fundamental, en base al compromiso asumido con los cooperantes
+                    holandeses (NUFFIC y la Universidad de Utrecht), fue garantizar la sostenibilidad de las actividades
+                    de
+                    este Programa.
+                    A partir del 2010, mediante Resolución Rectoral N° 389/10, el Programa MEMI adopta la denominación
+                    de
+                    Centro de Mejoramiento de la Enseñanza de la Matemática e Informática (Centro MEMI).</p>
+            </div>
+            <div class="autoridades">
+                <h4>Autoridades</h4>
+                <div class="w3-row w3-padding">
+                    <div class="w3-col s12 m4 w3-padding-small">
+                        <div class="carta w3-card-4 w3-center w3-padding">
+                            <img src="imgs/placeholder.jpeg" alt="Alps">
+                            <div class="w3-container w3-center">
+                                <p>Mgr. Kirt Rolando Jaldín Rosales</p>
+                                <p>Director Centro MEMI</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w3-col s12 m4 w3-padding-small">
+                        <div class="carta w3-card-4 w3-center w3-padding">
+                            <img src="imgs/placeholder.jpeg" alt="Alps">
+                            <div class="w3-container w3-center">
+                                <p>Mgr. Luis Roberto Zegarra Dorado</p>
+                                <p>Coordinador Área Matemática</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w3-col s12 m4 w3-padding-small">
+                        <div class="carta w3-card-4 w3-center w3-padding">
+                            <img src="imgs/placeholder.jpeg" alt="Alps">
+                            <div class="w3-container w3-center">
+                                <p>Mgr. Jorge Orellana Araoz</p>
+                                <p>Coordinador Área Informática</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+        <section id="servicios">
+            <h2 class="w3-center">Servicios</h2>
+            <div class="servicios-info">
+                <h4>Cursos de formación para profesores de Colegio</h4>
+                <p>Enseñando a enseñar en las áreas de Matemáticas y Computación, con un enfoque práctico y basado en
+                    las
+                    nuevas tecnologías de información y comunicación, respetando los lineamientos educativos para
+                    secundaria,
+                    pero con una proyección de utilidad para la transición de alumnos Colegio - Universidad.</p>
+
+                <h4>Cursos de actualización para profesionales</h4>
+                <p>Orientado a la actualización de profesionales egresados de las carreras de Matemáticas, Informática y
+                    Sistemas, además de otras carreras, en tecnologías informáticas emergentes o de tendencia. Todos los
+                    cursos
+                    con valor curricular para los participantes.</p>
+
+                <h4>Asesoramiento en la enseñanza de las Matemáticas y la Informática</h4>
+                <p>Brindamos asesoramiento y seguimiento a profesores de secundaria y docentes universitarios de las
+                    áreas
+                    de
+                    Matemáticas e Informática en métodos, técnicas y herramientas pedagógicas que mejoren su práctica
+                    docente y
+                    el aprendizaje significativo de sus estudiantes.</p>
+
+                <h4>Conferencias, seminarios especializados</h4>
+                <p>Facilitamos nuestros ambientes e infraestructura para conferencias, seminarios, talleres,
+                    conversatorios
+                    con
+                    profesionales destacados locales o extranjeros, que quieran compartir sus experiencias y
+                    conocimientos
+                    con
+                    profesionales y estudiantes de nuestra universidad. Disponemos de dos salas con capacidad de 40
+                    personas
+                    cada una, equipados con: data display, pizarras, porta banderas, etc.</p>
+
+                <h4>Alquiler de ambientes</h4>
+                <p>Disponemos de dos ambientes cómodos para defensas públicas, cursos, seminarios, talleres, de carácter
+                    privado, con todo el equipamiento para el éxito de sus eventos.</p>
+            </div>
+        </section>
+        <section id="icpc" class="">
+            <h2 class="w3-center">ICPC UMSS</h2>
+            <div class="icpc-info w3-row-padding">
+                <div class="w3-col s12 m6">
+                    <h4>International Collegiate Programming Contest</h4>
+                    <p>El ICPC (Concurso Internacional Universitario de Programación) es la competencia de programación
+                        más prestigiosa para estudiantes universitarios. Cada año, equipos de tres estudiantes
+                        representan a sus universidades y resuelven problemas algorítmicos bajo presión de tiempo.</p>
+                    <p>Fomenta el trabajo en equipo, la creatividad y la capacidad de resolver problemas complejos,
+                        desarrollando habilidades clave en informática y programación competitiva. Los equipos que
+                        destacan en las etapas regionales avanzan a la final mundial, enfrentándose a los mejores
+                        equipos del planeta.</p>
+                    <p>Participar en el ICPC no solo representa un desafío académico, sino también una oportunidad para
+                        crecer profesionalmente y conectar con la comunidad global de programación.</p>
+                </div>
+                <div class="w3-col s12 m6">
+                    <img src="https://scontent.fcbb2-1.fna.fbcdn.net/v/t39.30808-6/484570189_641139055287725_3629948757248896917_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=f727a1&_nc_ohc=on-wOq27JGsQ7kNvwFRnsmh&_nc_oc=AdnHFtb7pAOd3VpFXW1YO92nq87iKLFGJBzsO-8jyVfYYa1O7tRBy2W-bRifkFR8hZQ62bAVsU9Lc0_j-F4a4rdL&_nc_zt=23&_nc_ht=scontent.fcbb2-1.fna&_nc_gid=10eO1Caw0ymVszZ1DpV5FA&oh=00_Afd3No0KPCG3pnJZnln_s7n4dxiyEI1dFSGD6LcwumdX0g&oe=68E9C603"
+                        alt="ICPC UMSS" class="w3-image w3-round-large"
+                        style="width:100%;max-width: 500px; margin:auto; display:block;">
+                </div>
+            </div>
+        </section>
+
+        <footer id="contacto" class="info-footer">
+            <div class="elem-footer w3-flex footer-ubicacion">
+                <i class="fa fa-map-marker"></i>
+                <p>Calle Sucre, UMSS., Cochabamba, Bolivia</p>
+            </div>
+            <div class="elem-footer w3-flex footer-telef">
+                <i class="fa fa-phone"></i>
+                <p>4 4666037</p>
+            </div>
+            <div class="elem-footer w3-flex footer-mail">
+                <i class="fa fa-envelope"></i>
+                <p>memi@fcyt.umss.edu.bo</p>
+            </div>
+        </footer>
+        <script src="./index.js"></script>
+
+</body>
+
+</html>

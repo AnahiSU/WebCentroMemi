@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    
+    
+    
+
+
+    <title>Centro MEMI</title>
+<link rel="stylesheet" href="Centro%20MEMI_files/w3.css"><link rel="stylesheet" href="Centro%20MEMI_files/index.css"><link rel="stylesheet" href="Centro%20MEMI_files/font-awesome.min.css"><link rel="stylesheet" href="Centro%20MEMI_files/w3-colors-metro.css"><link rel="stylesheet" href="Centro%20MEMI_files/w3-colors-2025.css"></head>
+
+<body>
+    <header style="background-color: #477175; position: relative;">
+        <div class="w3-padding-large" style="display:flex; justify-content:space-between; align-items:center;">
+            <div style="display:flex; justify-content:start;">
+                <img src="Centro%20MEMI_files/memiLogo.png" style="width: 30%;" alt="logo memi">
+            </div>
+
+            <div style="display:flex; justify-content:end; gap: 1em; align-items:center;">
+                <img src="Centro%20MEMI_files/fcytLogo.png" style="width: 30%;" alt="fcyt logo">
+                <i onclick="toggleDropdown()" class="menu-icono fa fa-bars"></i>
+            </div>
+        </div>
+        <div id="dropdown" class="menu-dropdown w3-bar-block w3-card" style="display: none;">
+            <a href="#" class="w3-bar-item w3-button">Inicio</a>
+            <a href="#" class="w3-bar-item w3-button">Servicios</a>
+            <a href="#" class="w3-bar-item w3-button">Contacto</a>
+        </div>
+    </header>
+
+    <section class="" style="width: 100%;">
+        <div class="img-principal">
+            <p class="w3-container w3-center">Centro de Mejoramiento de la Enseñanza de la Matemática y la
+                Informática</p>
+        </div>
+        <h2 class="w3-center" style="margin: 0.2em">Avisos</h2>
+
+        <div class="slides w3-center w3-display-container">
+            <img class="content-slides mySlides" src="Centro%20MEMI_files/485475197_1159616502617311_4139070339943216745_n.jpg" style="display: block;">
+            <img class="content-slides mySlides" src="Centro%20MEMI_files/516623195_1242183937693900_8102777952400492993_n.jpg" style="display: none;">
+            <img class="content-slides mySlides" src="Centro%20MEMI_files/485793008_1159833639262264_5560706964077377164_n.jpg" style="display: none;">
+
+            <button class="w3-button w3-display-left" onclick="plusDivs(-1)">❮</button>
+            <button class="w3-button w3-display-right" onclick="plusDivs(1)">❯</button>
+        </div>
+
+
+
+        <section class="w3-center">
+            <h2 style="margin: 0.2em">Ubicación</h2>
+            <div class="" style=" background-color: #C1D9DB; ">
+                <img src="Centro%20MEMI_files/294321457_535885408323760_5329656468615746930_n.jpeg" alt="Mapa de ubicación" style=" max-width:35em;padding:1em; margin:auto; width:80%; height:80%; display:block; border-radius:8px;">
+            </div>
+        </section>
+
+        <footer class="w3-padding" style="background-color: #639A9F;">
+            <div class="footer-ubicacion">
+                <p>Calle Sucre, UMSS., Cochabamba, Bolivia</p>
+            </div>
+            <div class="footer-telef">
+                <p>4 4666037</p>
+            </div>
+            <div class="footer-mail">
+                <p>memi@fcyt.umss.edu.bo</p>
+            </div>
+        </footer>
+        <script>
+            var slideIndex = 1;
+            showDivs(slideIndex);
+
+            function plusDivs(n) {
+                showDivs(slideIndex += n);
+            }
+
+            function showDivs(n) {
+                var i;
+                var x = document.getElementsByClassName("mySlides");
+                if (n > x.length) { slideIndex = 1 }
+                if (n < 1) { slideIndex = x.length }
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+                x[slideIndex - 1].style.display = "block";
+            }
+
+            function toggleDropdown() {
+                const d = document.getElementById("dropdown");
+                d.style.display = d.style.display === "block" ? "none" : "block";
+            }
+        </script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</section></body></html>
